@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowUpRight, Sparkles } from "lucide-react";
 import LiveClock from "./LiveClock";
 import { CATEGORIES, PRODUCTS } from "@/lib/catalog";
@@ -48,6 +49,7 @@ export default function Footer() {
           {/* Column 1: Brand Essence */}
           <div className="lg:col-span-2 space-y-4">
             <Link href="/" className="inline-flex items-center gap-2">
+              <Image src="/images/vicinix-cream.svg" alt="" width={42} height={35} />
               <span className="font-serif text-2xl font-bold tracking-widest text-[var(--text-primary)]">
                 VICINIX
               </span>

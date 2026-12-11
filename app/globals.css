@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+@keyframes partner-float {
+  50% { translate: 0 -6px; }
+}
+
 @theme {
   --color-bg-base: var(--bg-base);
   --color-bg-surface: var(--bg-surface);

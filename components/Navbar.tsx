@@ -4,6 +4,7 @@ import ProductStatusBadge from "@/components/ProductStatusBadge";
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Menu, X, ArrowUpRight, Shield, DollarSign, Cpu, Sparkles } from "lucide-react";
 import ThemeToggle from "@/components/ui/ThemeToggle";
@@ -84,6 +85,7 @@ export default function Navbar() {
           
           {/* Brand Logo */}
           <Link href="/" className="flex items-center gap-2 group">
+            <Image src="/images/vicinix-cream.svg" alt="" width={42} height={35} />
             <span className="font-serif tracking-widest text-2xl font-bold text-[var(--text-primary)] transition-colors">
               VICINIX
             </span>

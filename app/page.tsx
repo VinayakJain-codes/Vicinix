@@ -23,6 +23,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer/Footer";
 import { CATEGORIES, PRODUCTS } from "@/lib/catalog";
 import ChooseGoal from "@/components/ChooseGoal";
+import Collaborations from "@/components/Collaborations";
 import CaseStudies from "@/components/CaseStudies";
 import ProductStatusBadge from "@/components/ProductStatusBadge";
 import HomeTeaser from "@/components/SocialMarketing/HomeTeaser";
@@ -115,6 +116,7 @@ export default function HomePage() {
         {/* =========================================================================
             CATEGORIES OVERVIEW (Liquid Glass 3 Pillars)
             ========================================================================= */}
+        <Collaborations />
         <ChooseGoal />
 
         <section className="mx-auto max-w-7xl px-5 pb-16 sm:px-8" aria-labelledby="playground-title">
