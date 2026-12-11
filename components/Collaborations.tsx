@@ -1,19 +1,23 @@
 import Image from "next/image";
+import chaosPoster from "@/public/images/partners/og-chaos-collaboration.webp";
+import runClubPoster from "@/public/images/partners/run-club-collaboration.webp";
 
 const partners = [
   {
     name: "The OG Chaos Co.",
     href: "https://enterchaos.vicinix.co.in/",
-    logo: "chaos.jpg",
-    backdrop: "from-fuchsia-950 to-black",
-    story: "An event starts long before the doors open. Since our launch, we’ve teamed up with The OG Chaos Co., the event management crew powering the technology behind this collaboration.",
+    poster: chaosPoster,
+    posterAlt: "Vicinix and The OG Chaos Co. collaboration poster showing a crew member overlooking a live concert.",
+    backdrop: "bg-[#030306]",
+    story: "Vicinix is the tech and social partner for The OG Chaos Co., managing event technology, ticketing, and social media.",
   },
   {
     name: "Triple Zero One Run Club",
     href: "https://triple01club.vicinix.co.in/",
-    logo: "run-club.png",
-    backdrop: "from-blue-950 to-slate-900",
-    story: "Running may be an individual sport, but a club gives people a reason to show up together. Triple Zero One Run Club brought that community to our partnership and powered the technology behind it.",
+    poster: runClubPoster,
+    posterAlt: "Vicinix and Triple Zero One Run Club collaboration poster showing four runners on a hill road at sunrise.",
+    backdrop: "bg-slate-900",
+    story: "Vicinix is the tech partner for Triple Zero One Run Club, powering the club’s website and digital experience.",
   },
 ];
 
@@ -22,12 +26,15 @@ export default function Collaborations() {
     <section id="collaborations" aria-labelledby="collaborations-title" className="relative mx-auto max-w-7xl px-5 py-16 sm:px-8">
       <h2 id="collaborations-title" className="mb-8 font-serif text-3xl font-bold sm:text-4xl">Our collaborations</h2>
       <div className="grid gap-6 md:grid-cols-2">
-        {partners.map(({ name, href, logo, backdrop, story }) => (
+        {partners.map(({ name, href, poster, posterAlt, backdrop, story }) => (
           <article key={name} className="overflow-hidden rounded-3xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] shadow-lg">
-            <div aria-hidden="true" className={`flex items-center justify-center gap-4 bg-gradient-to-br py-10 sm:gap-8 ${backdrop}`}>
-              <Image src="/images/partners/vicinix.webp" alt="" width={104} height={104} className="size-24 -rotate-3 rounded-2xl bg-white object-contain p-2 shadow-xl" />
-              <span className="text-3xl font-light text-white/80">×</span>
-              <Image src={`/images/partners/${logo}`} alt="" width={104} height={104} className="size-24 rotate-3 rounded-2xl object-contain shadow-xl motion-safe:animate-[partner-float_4s_ease-in-out_1]" />
+            <div className={backdrop}>
+              <Image
+                src={poster}
+                alt={posterAlt}
+                sizes="(max-width: 360px) calc(100vw - 2.5rem), 320px"
+                className="mx-auto block h-auto w-full max-w-xs"
+              />
             </div>
             <div className="p-6 sm:p-8">
               <h3 className="font-serif text-2xl font-bold">Vicinix × {name}</h3>
